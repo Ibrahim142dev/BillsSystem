@@ -1,0 +1,43 @@
+﻿@using BillsSystem.BLL.Reposatory.CopmanyR
+
+@{
+    ViewData["Title"] = "ViewItems";
+}
+
+@model List<ItemVM>
+@inject ICompanyRepo copmanyRepo;
+
+<center><h1>View Items</h1></center>
+
+<table class="table table-hover" asp-co>
+	<thead>
+		<tr>
+			<th scope="col">ID</th>
+			<th scope="col">Company Name</th>
+			<th scope="col">Type Name</th>
+			<th scope="col">Item Name</th>
+			<th scope="col">Selling Price</th>
+			<th scope="col">Buying Price</th>
+			<th scope="col">Edit</th>
+			<th scope="col">Delete</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var item in Model)
+		{
+			<tr>
+				<td>@item.Id</td>
+				<td>@item.CompanyName</td>
+				<td>@item.TypeName</td>
+				<td>@item.Name</td>
+				<td>@item.SellingPrice</td>
+				<td>@item.BuyingPrice</td>
+				<td>
+					<a class="btn btn-success" asp-action="Edit" asp-controller="Item" asp-route-id="@item.Id">Edit</a>
+				</td>
+				<td><a class="btn btn-danger" asp-action="Delete" asp-controller="Item" asp-route-id="@item.Id">Delete</a></td>
+			</tr>
+		}
+	</tbody>
+</table>
+

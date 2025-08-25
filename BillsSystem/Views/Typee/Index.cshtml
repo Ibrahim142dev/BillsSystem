@@ -1,0 +1,79 @@
+﻿@using BillsSystem.BLL.Reposatory.CompanyTypeR
+@using BillsSystem.BLL.Reposatory.CopmanyR
+@using BillsSystem.DAL.Entities
+@{
+    ViewData["Title"] = "Type Name";
+}
+@model TypeeVM
+@inject ICompanyRepo companyRepo;
+
+
+<div class="content-wrapper">
+    <div class="container-fluid">
+
+        <section id="horizontal-form-layouts">
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title-wrap bar-success">
+                                <h4 class="card-title" id="horz-layout-basic">Type</h4>
+                            </div>
+                            <p class="mb-0">This is the basic horizontal form with labels on left and cost estimation form is the default position.</p>
+                        </div>
+                        <div class="card-body">
+                            <div class="px-3">
+                                <form class="form form-horizontal" asp-action="Index" asp-controller="Typee" method="post" novalidate>
+                                    <div class="form-group row">
+                                        <label class="col-md-3 label-control" for="projectinput7">Company Name: </label>
+                                        <div class="col-md-9">
+
+                                            <select id="projectinput7"  class="form-control" asp-for="CompanyId">
+                                                <option value="0" selected="" disabled="">choose from Companies</option>
+                                                @foreach (var item in companyRepo.GetAll())
+                                                {
+                                                    <option value="@item.Id">@item.Name</option>
+                                                }
+                                            </select>
+                                            <span asp-validation-for="CompanyId" class="text-danger"></span>
+
+                                        </div>
+                                    </div>
+                                    <div class="form-group row">
+                                        <label class="col-md-3 label-control" for="projectinput9">Type Name : </label>
+                                        <div class="col-md-9">
+                                            <input type="text" id="projectinput9" class="form-control" asp-for="TypeName">
+                                            <span asp-validation-for="TypeName" class="text-danger"></span>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="form-actions">
+                                        <button type="button" class="btn btn-danger mr-1">
+                                            <i class="icon-trash"></i> Cancel
+                                        </button>
+                                        <button type="submit" class="btn btn-success">
+                                            <i class="icon-note"></i> Save
+                                        </button>
+
+                                        <a class="btn btn-success" asp-action="ViewTypes" asp-controller="Typee">View Typies</a>
+
+
+                                    </div>
+                                </form>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+        </section>
+    </div>
+</div>
+
+
+<script src="~/jquery/jquery.min.js"></script>
+<script src="~/jquery-validate/jquery.validate.min.js"></script>
+<script src="~/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+

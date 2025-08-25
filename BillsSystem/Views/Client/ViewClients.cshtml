@@ -1,0 +1,37 @@
+﻿
+@{
+    ViewData["Title"] = "ViewClients";
+}
+
+@model List<ClientVM>
+
+
+<center><h1>ViewClients</h1></center>
+
+<table class="table table-hover" asp-co>
+	<thead>
+		<tr>
+			<th scope="col">ID</th>
+			<th scope="col">Client Name</th>
+			<th scope="col">Phone</th>
+			<th scope="col">Address</th>
+			<th scope="col">Edit</th>
+			<th scope="col">Delete</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var item in Model)
+		{
+			<tr>
+				<td>@item.Id</td>
+				<td>@item.Name</td>
+				<td>@item.Phone</td>
+				<td>@item.Address</td>
+				<td>
+					<a class="btn btn-success" asp-action="Edit" asp-controller="Client" asp-route-id="@item.Id">Edit</a>
+				</td>
+				<td><a class="btn btn-danger" asp-action="Delete" asp-controller="Client" asp-route-id="@item.Id">Delete</a></td>
+			</tr>
+		}
+	</tbody>
+</table>

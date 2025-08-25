@@ -1,0 +1,41 @@
+﻿
+@{
+    ViewData["Title"] = "Edit Unit";
+}
+
+@model UnitVM
+
+<center>
+	<h1>Edit Unit</h1>
+</center>
+<div class="card-body">
+	<div class="px-3">
+
+		<form class="form form-horizontal" asp-controller="Unit" asp-action="Edit" method="post" novalidate>
+
+			<div class="form-group row">
+				<input type="hidden" asp-for="Id" class="form-control" />
+				<label class="col-md-3 label-control" for="projectinput9">Unit Name : </label>
+				<div class="col-md-9">
+					<input type="text" id="projectinput9" asp-for="Name" class="form-control">
+					<span class="text-danger" asp-validation-for="Name"></span>
+				</div>
+
+			</div>
+
+			<center>
+				<div class="form-actions">
+					<button type="submit" class="btn btn-success">
+						<i class="icon-note"></i> Edit
+					</button>
+				</div>
+			</center>
+
+		</form>
+	</div>
+
+
+
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+	<script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>

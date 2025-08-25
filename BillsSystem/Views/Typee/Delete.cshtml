@@ -1,0 +1,64 @@
+﻿
+@{
+    ViewData["Title"] = "Delete";
+}
+
+
+@model TypeeVM
+
+
+<center>
+	<h1>Delete</h1>
+</center>
+<div class="card-body">
+	<div class="px-3">
+		<form class="form form-horizontal" asp-action="Index" asp-controller="Typee" method="post" novalidate>
+			<div class="form-group row">
+				<label class="col-md-3 label-control" for="projectinput7">Company Name: </label>
+				<div class="col-md-9">
+
+					<input type="text" id="projectinput9" class="form-control" asp-for="CompanyId" disabled>
+					<span asp-validation-for="CompanyId" class="text-danger"></span>
+
+					@* <select id="projectinput7" class="form-control" asp-for="CompanyId">
+						<option value="0" selected="" disabled="">choose from Companies</option>
+						@foreach (var item in TypeRepo.GetAll())
+						{
+							<option value="@item.Id">@item.Name</option>
+						}
+					</select>
+					<span asp-validation-for="CompanyId" class="text-danger"></span> *@
+
+				</div>
+			</div>
+			<div class="form-group row">
+				<input type="hidden" asp-for="Id" class="form-control" />
+				<label class="col-md-3 label-control" for="projectinput9">Type Name : </label>
+				<div class="col-md-9">
+					<input type="text" id="projectinput9" class="form-control" asp-for="TypeName" disabled>
+					<span asp-validation-for="TypeName" class="text-danger"></span>
+
+				</div>
+			</div>
+
+
+			<center>
+				<div class="form-actions">
+					<button type="submit" class="btn btn-success">
+						<i class="icon-note"></i> Delete
+					</button>
+				</div>
+			</center>
+		</form>
+	</div>
+
+</div>
+
+
+
+
+
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>

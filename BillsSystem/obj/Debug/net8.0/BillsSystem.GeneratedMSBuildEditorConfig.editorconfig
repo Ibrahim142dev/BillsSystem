@@ -1,0 +1,133 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = BillsSystem
+build_property.RootNamespace = BillsSystem
+build_property.ProjectDir = C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Client/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50XERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Client/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50XEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Client/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Client/ViewClients.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50XFZpZXdDbGllbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Company/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Company/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Company/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Company/ViewCompanies.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVxWaWV3Q29tcGFuaWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Item/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSXRlbVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Item/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSXRlbVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Item/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSXRlbVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Item/ViewItems.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSXRlbVxWaWV3SXRlbXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/SalesInvoice/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNJbnZvaWNlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Typee/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHlwZWVcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Typee/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHlwZWVcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Typee/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHlwZWVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Typee/ViewTypes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHlwZWVcVmlld1R5cGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Unit/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVW5pdFxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Unit/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVW5pdFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Unit/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVW5pdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/Unit/ViewUnits.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVW5pdFxWaWV3VW5pdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/giga byte/OneDrive/Desktop/BackEnd/C\#/Final Proj/Bills Project/BillsSystem/BillsSystem/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
