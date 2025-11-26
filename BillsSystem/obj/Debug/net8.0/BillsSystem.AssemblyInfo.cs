@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BillsSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af80b276beda0306c664ff697fc19fc279289b68")]
 [assembly: System.Reflection.AssemblyProductAttribute("BillsSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BillsSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

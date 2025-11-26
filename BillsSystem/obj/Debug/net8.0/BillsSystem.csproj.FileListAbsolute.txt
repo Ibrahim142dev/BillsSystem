@@ -435,12 +435,6 @@ C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSys
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets\msbuild.BillsSystem.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets\msbuild.BillsSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets\msbuild.build.BillsSystem.props
-C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BillsSystem.props
-C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BillsSystem.props
-C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets.pack.json
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\BillsSys.B796A1A4.Up2Date
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\BillsSystem.genruntimeconfig.cache
@@ -564,3 +558,9 @@ C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSys
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\bin\Debug\net8.0\AutoMapper.dll
 C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\BillsSystem.sourcelink.json
+C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\giga byte\OneDrive\Desktop\BackEnd\C#\Final Proj\Bills Project\BillsSystem\BillsSystem\obj\Debug\net8.0\staticwebassets.build.json.cache

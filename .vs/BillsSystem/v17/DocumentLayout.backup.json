@@ -3,20 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\views\\client\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\views\\client\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\views\\client\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\views\\client\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\bll\\reposatory\\clientr\\clientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\bll\\reposatory\\clientr\\clientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\views\\client\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\views\\client\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\views\\client\\viewclients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\views\\client\\viewclients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\bll\\reposatory\\clientr\\clientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\bll\\reposatory\\clientr\\clientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\bll\\reposatory\\clientr\\iclientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\bll\\reposatory\\clientr\\iclientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\views\\unit\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -31,20 +51,8 @@
       "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\bll\\reposatory\\unitr\\unitrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\bll\\reposatory\\clientr\\iclientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\bll\\reposatory\\clientr\\iclientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\bll\\reposatory\\unitr\\iunitrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\bll\\reposatory\\unitr\\iunitrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\views\\client\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\views\\client\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\views\\client\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|solutionrelative:billssystem\\views\\client\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{51FD5DBE-AD39-40F4-9CF2-B9EBCB69D018}|BillsSystem\\BillsSystem.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\c#\\final proj\\bills project\\billssystem\\billssystem\\views\\unit\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -66,11 +74,40 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "BillsSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\appsettings.json",
+              "RelativeToolTip": "BillsSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T17:10:31.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Program.cs",
+              "RelativeDocumentMoniker": "BillsSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Program.cs",
+              "RelativeToolTip": "BillsSystem\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:59:52.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "UnitController.cs",
               "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Controllers\\UnitController.cs",
               "RelativeDocumentMoniker": "BillsSystem\\Controllers\\UnitController.cs",
@@ -78,60 +115,31 @@
               "RelativeToolTip": "BillsSystem\\Controllers\\UnitController.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAA4wEkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T21:54:12.797Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ClientController.cs",
-              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Controllers\\ClientController.cs",
-              "RelativeDocumentMoniker": "BillsSystem\\Controllers\\ClientController.cs",
-              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Controllers\\ClientController.cs*",
-              "RelativeToolTip": "BillsSystem\\Controllers\\ClientController.cs*",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAuwEoAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T21:54:11.349Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:54:12.797Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "IUnitRepo.cs",
-              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\UnitR\\IUnitRepo.cs",
-              "RelativeDocumentMoniker": "BillsSystem\\BLL\\Reposatory\\UnitR\\IUnitRepo.cs",
-              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\UnitR\\IUnitRepo.cs",
-              "RelativeToolTip": "BillsSystem\\BLL\\Reposatory\\UnitR\\IUnitRepo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "BillsSystem\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "BillsSystem\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwDYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T21:52:01.045Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:54:11.349Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "UnitRepo.cs",
-              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\UnitR\\UnitRepo.cs",
-              "RelativeDocumentMoniker": "BillsSystem\\BLL\\Reposatory\\UnitR\\UnitRepo.cs",
-              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\UnitR\\UnitRepo.cs",
-              "RelativeToolTip": "BillsSystem\\BLL\\Reposatory\\UnitR\\UnitRepo.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAIwDcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T21:52:01.662Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "ClientRepo.cs",
               "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\ClientR\\ClientRepo.cs",
               "RelativeDocumentMoniker": "BillsSystem\\BLL\\Reposatory\\ClientR\\ClientRepo.cs",
               "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\ClientR\\ClientRepo.cs",
               "RelativeToolTip": "BillsSystem\\BLL\\Reposatory\\ClientR\\ClientRepo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwDUAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T21:51:57.581Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:51:57.581Z"
             },
             {
               "$type": "Document",
@@ -143,25 +151,11 @@
               "RelativeToolTip": "BillsSystem\\BLL\\Reposatory\\ClientR\\IClientRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T21:51:58.348Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:51:58.348Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Unit\\Delete.cshtml",
-              "RelativeDocumentMoniker": "BillsSystem\\Views\\Unit\\Delete.cshtml",
-              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Unit\\Delete.cshtml",
-              "RelativeToolTip": "BillsSystem\\Views\\Unit\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T21:46:52.684Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Unit\\Edit.cshtml",
               "RelativeDocumentMoniker": "BillsSystem\\Views\\Unit\\Edit.cshtml",
@@ -169,38 +163,95 @@
               "RelativeToolTip": "BillsSystem\\Views\\Unit\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T21:46:52.156Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:46:52.156Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Edit.cshtml",
               "RelativeDocumentMoniker": "BillsSystem\\Views\\Client\\Edit.cshtml",
               "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Edit.cshtml",
               "RelativeToolTip": "BillsSystem\\Views\\Client\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T21:46:34.3Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:46:34.3Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "ViewClients.cshtml",
               "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\ViewClients.cshtml",
               "RelativeDocumentMoniker": "BillsSystem\\Views\\Client\\ViewClients.cshtml",
               "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\ViewClients.cshtml",
               "RelativeToolTip": "BillsSystem\\Views\\Client\\ViewClients.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T21:46:33.036Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:46:33.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Index.cshtml",
+              "RelativeDocumentMoniker": "BillsSystem\\Views\\Client\\Index.cshtml",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Index.cshtml",
+              "RelativeToolTip": "BillsSystem\\Views\\Client\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T21:46:33.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BillsSystem\\Views\\Client\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Delete.cshtml",
+              "RelativeToolTip": "BillsSystem\\Views\\Client\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T21:46:35.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UnitRepo.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\UnitR\\UnitRepo.cs",
+              "RelativeDocumentMoniker": "BillsSystem\\BLL\\Reposatory\\UnitR\\UnitRepo.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\UnitR\\UnitRepo.cs",
+              "RelativeToolTip": "BillsSystem\\BLL\\Reposatory\\UnitR\\UnitRepo.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T21:52:01.662Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
+              "Title": "IUnitRepo.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\UnitR\\IUnitRepo.cs",
+              "RelativeDocumentMoniker": "BillsSystem\\BLL\\Reposatory\\UnitR\\IUnitRepo.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\BLL\\Reposatory\\UnitR\\IUnitRepo.cs",
+              "RelativeToolTip": "BillsSystem\\BLL\\Reposatory\\UnitR\\IUnitRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T21:52:01.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Unit\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BillsSystem\\Views\\Unit\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Unit\\Delete.cshtml",
+              "RelativeToolTip": "BillsSystem\\Views\\Unit\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T21:46:52.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Unit\\Index.cshtml",
               "RelativeDocumentMoniker": "BillsSystem\\Views\\Unit\\Index.cshtml",
@@ -208,12 +259,11 @@
               "RelativeToolTip": "BillsSystem\\Views\\Unit\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T21:46:51.38Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:46:51.38Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "ViewUnits.cshtml",
               "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Unit\\ViewUnits.cshtml",
               "RelativeDocumentMoniker": "BillsSystem\\Views\\Unit\\ViewUnits.cshtml",
@@ -221,34 +271,7 @@
               "RelativeToolTip": "BillsSystem\\Views\\Unit\\ViewUnits.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T21:46:50.877Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Delete.cshtml",
-              "RelativeDocumentMoniker": "BillsSystem\\Views\\Client\\Delete.cshtml",
-              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Delete.cshtml",
-              "RelativeToolTip": "BillsSystem\\Views\\Client\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T21:46:35.068Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Index.cshtml",
-              "RelativeDocumentMoniker": "BillsSystem\\Views\\Client\\Index.cshtml",
-              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\C#\\Final Proj\\Bills Project\\BillsSystem\\BillsSystem\\Views\\Client\\Index.cshtml",
-              "RelativeToolTip": "BillsSystem\\Views\\Client\\Index.cshtml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-25T21:46:33.621Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T21:46:50.877Z"
             }
           ]
         }
